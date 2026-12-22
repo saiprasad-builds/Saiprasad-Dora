@@ -1,6 +1,6 @@
 
 const developer = {
-    name: "E Sai Prasad ",
+    name: "E Sai Prasad Dora",
     course: "B.Tech Computer Science",
     interest: "Cyber Security and Web Development"
 };
